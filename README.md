@@ -1,5 +1,5 @@
 # Pokédex Kanto
-Aplicación web para explorar Pokémon de la región de Kanto
+Aplicación web para explorar los 151 Pokémon de Kanto y crear un equipo personalizado, con datos de PokéAPI.
 
 ## Tecnologías
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
@@ -14,24 +14,25 @@ Aplicación web para explorar Pokémon de la región de Kanto
 ![MyMemory Translate](https://img.shields.io/badge/MyMemory%20Translate-2B6CB0?style=for-the-badge&logo=googletranslate&logoColor=white)
 
 ## Funcionalidades
-- Búsqueda y filtrado (tipo y ordenación) de los 151 iniciales
-- Vista de detalle con estadísticas y descripción (con traducción ES/EN)
-- Gestión de equipo: añadir Pokémon con formulario y guardado en localStorage
-- Toggle de tema claro/oscuro con localStorage
+- Búsqueda por nombre, filtrado por tipo y ordenación alfabética o por número de Pokédex.
+- Fichas con imágenes, tipos, estadísticas, altura, peso y hábitat.
+- Descripciones en español con traducción al inglés mediante MyMemory.
+- Creación de equipo con nivel, objeto, movimientos y notas mediante formularios con validación.
+- Consulta y eliminación de integrantes del equipo.
+- Equipo y tema claro/oscuro guardados en `localStorage`.
+- Animaciones de carga y mensajes de error
 
-# Instalación
-- Clonar repositorio
+## Instalación y ejecución
+
+Requiere Node.js y npm.
+
 ```bash
 git clone https://github.com/NereaTM/PokeApi-Kanto-Ui.git
-cd pokeapi
+cd PokeApi-Kanto-Ui
+npm install
+npm run dev
 ```
 
-- Instalar dependencias
-```bash
-  npm install
-```
+Abre la dirección que indique Vite en la terminal.
 
-- Iniciar
-```bash
-  npm run dev
-```
+Los datos se consultan en APIs externas y el equipo se guarda en el navegador, sin backend propio.
